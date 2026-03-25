@@ -1,0 +1,66 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: capitalize;
+}
+
+.container{
+    height: 100vh;
+    width: 100%;
+    background-color:rgb(146, 136, 136) ;
+    display: flex;
+    justify-content: center;
+
+}
+
+.contant{
+    padding: 20px;
+    background-color: burlywood;
+
+}
+label{
+    font-weight: bold;
+    display: block;
+    text-align: center;
+    padding: 10px;
+    font-size: 1.5rem;
+}
+input{
+    padding: 10px;
+    outline: none;
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+}
+.btn{
+    padding:9px 10px;
+    outline: none;
+    border: none;
+    background: #0000004d;
+    color: white;
+    font-weight:bold ;
+    border-radius: 5px;
+}
+.tudo-list{
+    
+}
+ul li{
+    list-style: none;
+    padding: 8px;
+    margin-top: 5px;
+    background: #2e2c2ca6;
+    color: #fff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ul li i{
+     font-size: 1.3rem; 
+     padding:0px 5px;
+     cursor: pointer;
+    
+}
